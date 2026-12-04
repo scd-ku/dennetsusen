@@ -19,3 +19,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Scope and third-party rights (2026-12-04)
+
+MIT applies only to original code, and CC BY 4.0 only to original documentation and educational materials, in each case to which the Laboratory holds the necessary rights. Firebase SDK 11.0.0, QRCode.js, Firebase and Gemini services, and participant experiment records are excluded from the Laboratory's grants. Service terms and data rights remain separate.
+
+No whole-application reuse clearance is asserted. This notice does not withdraw previously valid grants.
